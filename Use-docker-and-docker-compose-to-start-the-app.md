@@ -1,9 +1,9 @@
-# What is docker
+## What is docker
 
-# What is docker compose
+## What is docker compose
 
-# How does this app get "composed"
+## How does this app get "composed"
 
-## Dockerfile explained
+### Dockerfile explained
 
-## Docker compose YML file explained
+### Docker compose YML file explained
