@@ -1,0 +1,7 @@
+- `/decisiontrees` folder contains all the module contents in JSON format.
+- `/doc` contains examples, screenshots and other materials for documentation and readme.
+- `/nginx` contains the dockerfile as well as configuration file for NGINX web server (docker image). Make sure you change the **server-name** in nginx.conf with your own domain name.
+- `/nginx_wo_ssl` contains the dockerfile and configuration file for NGINX web server **without SSL certificate**. This is an alternative to the other `nginx` image.
+- `/static` contains the javascript, css, and other static resources for the web application
+- `/templates` contains the jinja templates for the flask based web application to render
+- `/test` contains a few python scripts to validate the module content json
