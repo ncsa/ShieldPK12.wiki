@@ -66,9 +66,13 @@ You can also see how other modules were written under the [decisiontrees](decisi
   /special-education/questions`
 - **prettyModuleName** is the pretty name for a module where space and other special characters are allowed. For 
   example, `"prettyModuleName":"special education"`
-  ![img.png](doc/moduleName.png)
+  
+![img.png](https://github.com/longshuicy/ShieldPK12/blob/develop/doc/checklists.png?raw=true)
+
 - **moduleDescription**: a short paragraph of module description will be reflected on the module cards located 
-  at the landing page. ![moduleDescription.png](doc/moduleDescription.png)
+  at the landing page. 
+![moduleDescription.png](https://github.com/longshuicy/ShieldPK12/blob/develop/doc/moduleDescription.png?raw=true)
+
 --------------------------------  
 - **moduleContent** contains a list of Q&A items. Each item is one screen:  
 ```angular2html
@@ -108,7 +112,9 @@ You can also see how other modules were written under the [decisiontrees](decisi
 - **nextQID** is the ID of the next question that you want to point user toward upon selection. **It is very 
   important that you put down the a valid existing QID, otherwise it may cause malfunction of the app. If you 
   reach the end of your module (last question), then simply put `null` as the nextQID.**
-![img.png](doc/moduleContent.png)  
+
+![img.png](https://github.com/longshuicy/ShieldPK12/blob/develop/doc/moduleContent.png?raw=true)
+
 
 
 The skip/display for some questions may depend on previous answers.
@@ -246,7 +252,8 @@ Otherwise, this question "2a-i" will be skipped.
   ```
 - **cretieria** constains a list of answer IDs
 - **AID**: valid, existing answer ID. Please refer to the explanation in `"moduleContent" -> "answers" -> "AID"`
-![img.png](doc/checklists.png)
+![img.png](https://github.com/longshuicy/ShieldPK12/blob/develop/doc/checklists.png?raw=true)
+
 
 ### Integrate the new module into the app
 - Once you have your new module file `{your new module}.json`, simply place it under the [/decisiontrees](/decisiontrees) folder.
