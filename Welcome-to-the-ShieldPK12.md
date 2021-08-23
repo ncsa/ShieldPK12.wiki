@@ -1,4 +1,4 @@
-Welcome to the ShieldPK12 wiki! Visit: https://shield-k12-playbook.ncsa.illinois.edu/
+Visit: https://shield-k12-playbook.ncsa.illinois.edu/
 
 ## About this playbook
 The purpose of this playbook is to provide a user-friendly guide to the decisions that need to be made around school management during a pandemic. The guide is organized into independent modules, each covering a different topic.
