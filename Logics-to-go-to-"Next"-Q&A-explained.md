@@ -1,4 +1,6 @@
-At the core, we use a [Module](https://github.com/ncsa/ShieldPK12/blob/develop/decisiontrees/module.py) class to represent each question and answer screen. It has various methods implemented to navigate forward and backwards based on users' answers.
+At the core, we use a [Module](https://github.com/ncsa/ShieldPK12/blob/develop/decisiontrees/module.py) class to represent each question and answer screen. APIs are build on top of this class. 
+
+It has various methods implemented to navigate forward and backwards based on users' answers. 
 
 ```
     def __init__(self, module):
@@ -60,15 +62,22 @@ Feel free to test various functionality of the class by using the following code
                 {"QID": "2a-ii-1", "AID": ["2a-ii-1-a"]}, {"QID": "2a", "AID": ["2a-ii"]}, {"QID": "2", "AID": ["2"]},
                 {"QID": "1c", "AID": ["1c-yes"]}, {"QID": "1b", "AID": ["1b-i"]}, {"QID": "1a", "AID": ["1a-i"]},
                 {"QID": "1", "AID": ["1"]}]
+```
 
-    # test going to next page
+test going to next page
+```
     print(distancing_decision_module.next_page(question_id="3", answer_id_list=["3a", "3c"], past_qna=past_qna))
+```
 
-    # test getting the report
+test getting the report
+```
     report = distancing_decision_module.generate_qna_report(past_qna)
     print(report)
-    
-    # test compiling the checklist
+```
+
+test compiling the checklist
+
+```    
     checklist = distancing_decision_module.compile_checklist(past_qna, ref)
     print(checklist)
 ```
