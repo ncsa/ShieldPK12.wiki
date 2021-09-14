@@ -11,7 +11,7 @@ Max and Min number is used to **roughly estimate** the progress.
 ***
 
 ```
-    def get_current_page(self, question_id="1")
+    def get_current_page(self, question_id="1"):
 ```
 Given an question id, this method will return the current page content
 
@@ -20,16 +20,16 @@ Given an question id, this method will return the current page content
 ``` 
     def next_page(self, question_id, answer_id_list, past_qna):
 ```
-Given the current question id and answers, this method will return the next page. If there is skip rules on the question, e.g. If a user chose A an answer in the past, and it has a rule that to display only if user chose B, then this question will be skipped. 
+Given the current question id and answers, this method will return the next page. If there are **skip rules** on the question, e.g. If a user chose A an answer in the past, and it has a rule that to display question **only if** user chose B, then this question will be skipped. 
 
-To see more details on how we recursively skip a question, please look into the code and find private method: `def _skip_page(self, page, past_qna):`
+To see more details on how we recursively check for skip, please look into the code of this private method: `def _skip_page(self, page, past_qna):`
 
 ***
 
 ```
    def prev_page(self, prev_question_id):
 ```
-On the browser session storage, we maintain a queue of past answers. This method takes in a past question id, and return to that question. 
+On the browser session storage, we maintain a stack of past answers question and answer ids. This method takes in the most recent past question id at the top of the stack, and return to that question. 
 
 
 ***
