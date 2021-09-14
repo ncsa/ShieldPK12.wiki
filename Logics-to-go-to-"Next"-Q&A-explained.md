@@ -6,7 +6,7 @@ At the core, we use a [Module](https://github.com/ncsa/ShieldPK12/blob/develop/d
         self.max_num_q = len(self.module)
         self.min_num_q = len([m for m in self.module if "rules" not in m ])
 ```
-Max and Min number is used to **estimate** the progress
+Max and Min number is used to **roughly estimate** the progress.
 
 ***
 
